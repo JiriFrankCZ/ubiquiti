@@ -1,0 +1,13 @@
+spring:
+  main:
+    web-application-type: none
+  shell:
+    interactive:
+      enabled: true
+
+network:
+  device:
+    initialize-default-data: true
+    max-devices-per-uplink: 100
+    max-network-depth: 10
+    enable-mac-normalization: true
